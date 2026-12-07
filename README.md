@@ -1,6 +1,6 @@
 ## 访问数：![hello](https://views.whatilearened.today/views/github/wukongdaily/deplives.svg)
 
-❤️ 收藏我的导航站不迷路 [here](https://wklife.netlify.app)
+❤️ 收藏我的名片站不迷路 [here](https://wukongdaily.github.io/)
 
 
 
@@ -9,7 +9,7 @@
 
 
 
-<a href="https://wkdaily.cpolar.top/01" target="_blank">
+<a href="https://wkdaily.cpolar.cn/01" target="_blank">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
        alt="Buy Me A Coffee"
        style="width:15%; height:auto;">
